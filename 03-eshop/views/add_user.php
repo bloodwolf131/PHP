@@ -1,0 +1,2 @@
+<main class="narrow"><h1>Добавление администратора</h1><p><a href="/admin">← В админ-панель</a></p><form class="panel" method="post" action="/admin/user/save">
+<label>Логин<input name="login" minlength="3" required></label><label>Пароль (не менее 8 символов)<input type="password" name="password" minlength="8" required></label><label>Email<input type="email" name="email" required></label><button>Создать пользователя</button></form></main>
